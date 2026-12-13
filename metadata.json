@@ -1,0 +1,6 @@
+{
+  "name": "ZestReel",
+  "description": "Social video Reels app with creator monetization, live streaming, realtime chat, React admin console, and Flutter Android APK deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
